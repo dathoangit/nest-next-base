@@ -1,0 +1,14 @@
+---
+description: Prefer backend Cursor skills when working in BE-nestJs
+globs: BE-nestJs/**/*.ts
+alwaysApply: false
+---
+
+# Prefer backend skills
+
+- For NestJS, API, auth, guards, TypeORM, and server-side structure: read and follow `BE-nestJs/.cursor/skills/nestjs-best-practices/SKILL.md` when the task is non-trivial.
+- If this workspace root is `BE-nestJs` only, use `.cursor/skills/nestjs-best-practices/SKILL.md`.
+- Fall back to `~/.agents/skills/nestjs-best-practices/SKILL.md` only if the bundled copy is missing.
+- Do not force skill loading for trivial edits (rename, typo, one-line fix).
+
+When skills were used, note: `Skills used: …` and `Why these skills: …`.

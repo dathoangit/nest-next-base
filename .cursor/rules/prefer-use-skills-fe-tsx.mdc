@@ -1,0 +1,16 @@
+---
+description: Prefer frontend Cursor skills when working in FE-nextJs (TSX)
+globs: FE-nextJs/**/*.tsx
+alwaysApply: false
+---
+
+# Prefer frontend skills (TSX)
+
+- For React/Next.js performance and patterns: `FE-nextJs/.cursor/skills/vercel-react-best-practices/SKILL.md`
+- For View Transitions / animation flows: `FE-nextJs/.cursor/skills/vercel-react-view-transitions/SKILL.md`
+- For UI/UX and accessibility reviews: `FE-nextJs/.cursor/skills/web-design-guidelines/SKILL.md`
+- If workspace root is `FE-nextJs` only, paths are under `.cursor/skills/…`.
+- Fall back to `~/.agents/skills/…` only if bundled copies are missing.
+- Skip skill loading for trivial tasks.
+
+When skills were used, note: `Skills used: …` and `Why these skills: …`.
